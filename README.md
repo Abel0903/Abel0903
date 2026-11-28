@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Irfan Azmii Musyaffa, Frontend Developer and UI/UX Enthusiast" />
+<img src="assets/hero.svg" width="100%" alt="Irfan Azmii Musyaffa" />
 
 <br />
 
-<a href="#featured-projects"><img src="https://img.shields.io/badge/View%20Projects-FBBF24?style=for-the-badge&labelColor=050B1F" alt="View Projects" /></a>
+<a href="#case-studies"><img src="https://img.shields.io/badge/View%20Case%20Studies-2563EB?style=for-the-badge&labelColor=0B1426" alt="View Case Studies" /></a>
 <a href="https://www.linkedin.com/in/irfan-azmii-musyaffa-984552390"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:irfanazmiim@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://instagram.com/irfnaism"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
@@ -15,36 +14,13 @@
 
 ## About
 
-I'm an aspiring **Frontend Developer** with a strong interest in **UI/UX Design**. I like work where clean interfaces, thoughtful design, and functional technology meet, and I'm currently exploring modern frontend development and AI-powered applications.
+Informatics student focused on **Frontend Development** and **UI/UX Design**. I enjoy work where clean interfaces, thoughtful design, and functional technology meet, and I'm currently exploring modern frontend development and AI-powered applications.
 
-> **Goal:** to grow into a frontend developer who bridges design and code.
-
-<br />
-
-## What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### UI/UX Design
-
-Interface design, UX exploration, wireframing & prototyping, and design consistency in Figma.
-
-</td>
-<td width="50%" valign="top">
-
-### Frontend Development
-
-Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
-
-</td>
-</tr>
-</table>
+**Goal:** a frontend developer who bridges design and code. Open to internship opportunities in Frontend or UI/UX.
 
 <br />
 
-## Skills
+## Core Skills
 
 <div align="center">
 
@@ -58,55 +34,51 @@ Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
 | **Frontend** | HTML, CSS, JavaScript |
 | **Backend** | PHP, Laravel, Java |
 | **Database** | MySQL, PostgreSQL |
-| **Tools & Deployment** | Git, GitHub, VS Code, Railway |
+| **Tools** | Git, GitHub, VS Code, Railway |
 
 <br />
 
-## Featured Projects
+## Case Studies
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> Both projects are university team assignments, so their repositories are **private**. Screenshots and a live demo are shown here instead. Source code walkthrough is available on request.
 
-### LandF
-**Campus Lost & Found Platform**
-<!-- Add the repository link here once the repo is pinned -->
+<br />
 
-Makes finding misplaced belongings on campus easier.
+### 1. LandF: Campus Lost & Found Platform
 
-- Upload and browse photos of found items
-- AI-assisted categorization and descriptions
-- Search via the homepage or Galih AI, the built-in chatbot
-- Secret-feature verification before the finder's contact is revealed
+| | |
+| :--- | :--- |
+| **Problem** | Belongings lost on campus are hard to trace: announcements are scattered across chat groups and easy to miss. |
+| **Solution** | A central platform where finders upload photos of found items and owners search them, with an AI assistant and a verification step before contact details are shared. |
+| **Result** | A working end-to-end prototype: photo upload and browsing, AI-assisted categorization and descriptions, search from the homepage or Galih AI chatbot, and secret-feature verification. |
+| **Tech** | `Laravel` `PostgreSQL` `REST API` `Figma` `AI` |
+| **My role** | UI/UX Design & Frontend Development |
+| **Access** | Private repository (course project) |
 
-`Laravel` `PostgreSQL` `REST API` `Figma` `AI`
+<img src="assets/landf-hero.jpg" alt="LandF landing page" width="100%" />
+<p align="center"><sub>Landing page</sub></p>
 
-**Role:** UI/UX Design & Frontend Development
-
-<img src="assets/landf-hero.jpg" alt="LandF landing page: Barang hilang, ketemu lagi" width="100%" />
-<br /><br />
 <img src="assets/landf-ai.jpg" alt="LandF Galih AI assistant section" width="100%" />
+<p align="center"><sub>Galih AI assistant</sub></p>
 
-</td>
-<td width="50%" valign="top">
+<br />
 
-### Santos Care
-**Hospital Management & Online Appointment Booking**
-[Live demo](https://santos-care.qmmalif.tech/)
-<!-- Add the repository link here once the repo is pinned -->
+### 2. Santos Care: Hospital Appointment Booking
 
-A digital experience for healthcare service management.
+| | |
+| :--- | :--- |
+| **Problem** | Patients often have to visit or call a hospital just to find a doctor's schedule and reserve a slot. |
+| **Solution** | A web app to search doctors by name, specialization, or practice day, then book an appointment online. |
+| **Result** | A working prototype with doctor search and filters, online booking, queue and reservation tracking, and a patient dashboard. |
+| **Tech** | `HTML` `CSS` `JavaScript` |
+| **My role** | Frontend Development & UI Design |
+| **Access** | [Live demo](https://santos-care.qmmalif.tech/) · Private repository (course project) |
 
-- Search doctors by name, specialization, or practice day
-- Book appointments with specialist doctors online
-- Track queue and reservation status
-- Patient dashboard
+<img src="assets/santos-home.jpg" alt="Santos Care: home page and doctor search" width="100%" />
+<p align="center"><sub>Home page and doctor search</sub></p>
 
-**Role:** Frontend Development & UI Design
-
-</td>
-</tr>
-</table>
+<img src="assets/santos-doctors.jpg" alt="Santos Care: doctor schedule page" width="100%" />
+<p align="center"><sub>Doctor schedule page</sub></p>
 
 <br />
 
@@ -117,7 +89,7 @@ A digital experience for healthcare service management.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg" width="100%">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
 <br /><br />
@@ -130,14 +102,6 @@ A digital experience for healthcare service management.
 
 ## Contact
 
-Open to connecting with developers, designers, and anyone who enjoys building meaningful digital products.
-
 - LinkedIn: [irfan-azmii-musyaffa](https://www.linkedin.com/in/irfan-azmii-musyaffa-984552390)
 - Email: [irfanazmiim@gmail.com](mailto:irfanazmiim@gmail.com)
 - Instagram: [@irfnaism](https://instagram.com/irfnaism)
-
-<div align="center">
-
-<sub>*"Good design is not just how it looks, but how it works."*</sub>
-
-</div>

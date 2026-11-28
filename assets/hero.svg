@@ -1,65 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-label="Irfan Azmii Musyaffa, Frontend Developer and UI/UX Enthusiast">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Irfan Azmii Musyaffa">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050B1F"/><stop offset="0.55" stop-color="#0B1A4A"/><stop offset="1" stop-color="#1D2F7A"/>
+    <linearGradient id="lineR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FCD34D"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#F59E0B"/>
-    </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.16"/>
-    </pattern>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>
+      .n { fill: #0F172A; }
+      .t { fill: #334155; }
+      .a { fill: #B45309; }
+      @media (prefers-color-scheme: dark) {
+        .n { fill: #FFFFFF; }
+        .t { fill: #E2E8F0; }
+        .a { fill: #FBBF24; }
+      }
+    </style>
   </defs>
 
-  <rect width="1000" height="430" rx="20" fill="url(#bg)"/>
-  <rect width="1000" height="430" rx="20" fill="url(#dots)"/>
-  <circle cx="850" cy="80" r="130" fill="#3B82F6" opacity="0.35" filter="url(#blur)"/>
-  <circle cx="110" cy="420" r="140" fill="#F59E0B" opacity="0.22" filter="url(#blur)"/>
+  <text class="n" x="68" y="118" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" letter-spacing="1">Irfan Azmii Musyaffa</text>
 
-  <!-- nav bar -->
-  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15">
-    <circle cx="66" cy="46" r="15" fill="url(#accent)"/>
-    <text x="66" y="51" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">IA</text>
-    <text x="90" y="51" font-weight="600" fill="#F1F5F9">Irfan Azmii</text>
-    <g fill="#94A3B8">
-      <text x="628" y="51">About</text>
-      <text x="698" y="51">Skills</text>
-      <text x="766" y="51">Projects</text>
-    </g>
-    <rect x="858" y="28" width="92" height="34" rx="17" fill="none" stroke="#FBBF24" stroke-opacity="0.7"/>
-    <text x="904" y="50" text-anchor="middle" font-weight="600" fill="#FCD34D">Contact</text>
-  </g>
-  <line x1="50" y1="82" x2="950" y2="82" stroke="#334155" stroke-opacity="0.6"/>
+  <!-- name ornament -->
+  <rect x="84" y="146" width="360" height="2" fill="url(#lineR)"/>
+  <rect x="70" y="141" width="12" height="12" rx="2" fill="#3B82F6" transform="rotate(45 76 147)"/>
 
-  <!-- headline -->
-  <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-    <rect x="70" y="104" width="196" height="30" rx="15" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.45"/>
-    <circle cx="90" cy="119" r="4" fill="#FBBF24"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
-    <text x="104" y="124" font-size="13" fill="#FDE68A" font-weight="600">Informatics Student</text>
-    <text x="70" y="178" font-size="24" fill="#94A3B8">Hi, I'm</text>
-    <text x="70" y="238" font-size="52" font-weight="800" fill="url(#nameGrad)">Irfan Azmii Musyaffa</text>
-  </g>
-
-  <!-- typing line -->
-  <text x="70" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" font-weight="700" fill="#FBBF24">~$</text>
+<!-- terminal -->
+  <g transform="translate(0 -108)">
+<!-- typing line -->
+  <text x="70" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" font-weight="700" class="a">~$</text>
   <clipPath id="clip0"><rect x="116" y="286" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.0048;0.0096;0.0144;0.0193;0.0241;0.0289;0.0337;0.0385;0.0433;0.0481;0.0530;0.0578;0.0626;0.0674;0.0722;0.0770;0.0819;0.0867;0.2070;0.2089;0.2107;0.2126;0.2144;0.2163;0.2181;0.2200;0.2219;0.2237;0.2256;0.2274;0.2293;0.2311;0.2330;0.2348;0.2367;0.2385;0.2570;1.0000" values="0.0;15.6;31.2;46.8;62.4;78.0;93.6;109.2;124.8;140.4;156.0;171.6;187.2;202.8;218.4;234.0;249.6;265.2;280.8;265.2;249.6;234.0;218.4;202.8;187.2;171.6;156.0;140.4;124.8;109.2;93.6;78.0;62.4;46.8;31.2;15.6;0.0;0.0;0.0"/></rect></clipPath>
-  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" fill="#E2E8F0" textLength="280.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">Frontend Developer</text>
-  <rect y="290" width="3" height="30" rx="1.5" fill="#FBBF24" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.0048;0.0096;0.0144;0.0193;0.0241;0.0289;0.0337;0.0385;0.0433;0.0481;0.0530;0.0578;0.0626;0.0674;0.0722;0.0770;0.0819;0.0867;0.2070;0.2089;0.2107;0.2126;0.2144;0.2163;0.2181;0.2200;0.2219;0.2237;0.2256;0.2274;0.2293;0.2311;0.2330;0.2348;0.2367;0.2385;0.2570;1.0000" values="119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;384.2;399.8;384.2;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;119.0"/></rect>
+  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" class="t" textLength="280.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">Frontend Developer</text>
+  <rect y="290" width="3" height="30" rx="1.5" class="a" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.0048;0.0096;0.0144;0.0193;0.0241;0.0289;0.0337;0.0385;0.0433;0.0481;0.0530;0.0578;0.0626;0.0674;0.0722;0.0770;0.0819;0.0867;0.2070;0.2089;0.2107;0.2126;0.2144;0.2163;0.2181;0.2200;0.2219;0.2237;0.2256;0.2274;0.2293;0.2311;0.2330;0.2348;0.2367;0.2385;0.2570;1.0000" values="119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;384.2;399.8;384.2;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;119.0"/></rect>
   <clipPath id="clip1"><rect x="116" y="286" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.3381;0.3430;0.3478;0.3526;0.3574;0.3622;0.3670;0.3719;0.3767;0.3815;0.3863;0.3911;0.3959;0.4007;0.4056;0.4104;0.5307;0.5326;0.5344;0.5363;0.5381;0.5400;0.5419;0.5437;0.5456;0.5474;0.5493;0.5511;0.5530;0.5548;0.5567;0.5585;0.5770;1.0000" values="0.0;0.0;15.6;31.2;46.8;62.4;78.0;93.6;109.2;124.8;140.4;156.0;171.6;187.2;202.8;218.4;234.0;249.6;234.0;218.4;202.8;187.2;171.6;156.0;140.4;124.8;109.2;93.6;78.0;62.4;46.8;31.2;15.6;0.0;0.0;0.0"/></rect></clipPath>
-  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" fill="#E2E8F0" textLength="249.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">UI/UX Enthusiast</text>
-  <rect y="290" width="3" height="30" rx="1.5" fill="#FBBF24" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.3381;0.3430;0.3478;0.3526;0.3574;0.3622;0.3670;0.3719;0.3767;0.3815;0.3863;0.3911;0.3959;0.4007;0.4056;0.4104;0.5307;0.5326;0.5344;0.5363;0.5381;0.5400;0.5419;0.5437;0.5456;0.5474;0.5493;0.5511;0.5530;0.5548;0.5567;0.5585;0.5770;1.0000" values="-100;119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;-100"/></rect>
+  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" class="t" textLength="249.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">UI/UX Enthusiast</text>
+  <rect y="290" width="3" height="30" rx="1.5" class="a" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.3381;0.3430;0.3478;0.3526;0.3574;0.3622;0.3670;0.3719;0.3767;0.3815;0.3863;0.3911;0.3959;0.4007;0.4056;0.4104;0.5307;0.5326;0.5344;0.5363;0.5381;0.5400;0.5419;0.5437;0.5456;0.5474;0.5493;0.5511;0.5530;0.5548;0.5567;0.5585;0.5770;1.0000" values="-100;119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;-100"/></rect>
   <clipPath id="clip2"><rect x="116" y="286" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.6715;0.6763;0.6811;0.6859;0.6907;0.6956;0.7004;0.7052;0.7100;0.7148;0.7196;0.7244;0.7293;0.7341;0.7389;0.7437;0.7485;0.7533;0.7581;0.8785;0.8804;0.8822;0.8841;0.8859;0.8878;0.8896;0.8915;0.8933;0.8952;0.8970;0.8989;0.9007;0.9026;0.9044;0.9063;0.9081;0.9100;0.9119;0.9304;1.0000" values="0.0;0.0;15.6;31.2;46.8;62.4;78.0;93.6;109.2;124.8;140.4;156.0;171.6;187.2;202.8;218.4;234.0;249.6;265.2;280.8;296.4;280.8;265.2;249.6;234.0;218.4;202.8;187.2;171.6;156.0;140.4;124.8;109.2;93.6;78.0;62.4;46.8;31.2;15.6;0.0;0.0;0.0"/></rect></clipPath>
-  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" fill="#E2E8F0" textLength="296.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Informatics Student</text>
-  <rect y="290" width="3" height="30" rx="1.5" fill="#FBBF24" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.6715;0.6763;0.6811;0.6859;0.6907;0.6956;0.7004;0.7052;0.7100;0.7148;0.7196;0.7244;0.7293;0.7341;0.7389;0.7437;0.7485;0.7533;0.7581;0.8785;0.8804;0.8822;0.8841;0.8859;0.8878;0.8896;0.8915;0.8933;0.8952;0.8970;0.8989;0.9007;0.9026;0.9044;0.9063;0.9081;0.9100;0.9119;0.9304;1.0000" values="-100;119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;384.2;399.8;415.4;399.8;384.2;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;-100"/></rect>
+  <text x="116" y="314" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" class="t" textLength="296.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">Informatics Student</text>
+  <rect y="290" width="3" height="30" rx="1.5" class="a" x="116"><animate attributeName="x" calcMode="discrete" dur="13.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.6715;0.6763;0.6811;0.6859;0.6907;0.6956;0.7004;0.7052;0.7100;0.7148;0.7196;0.7244;0.7293;0.7341;0.7389;0.7437;0.7485;0.7533;0.7581;0.8785;0.8804;0.8822;0.8841;0.8859;0.8878;0.8896;0.8915;0.8933;0.8952;0.8970;0.8989;0.9007;0.9026;0.9044;0.9063;0.9081;0.9100;0.9119;0.9304;1.0000" values="-100;119.0;134.6;150.2;165.8;181.4;197.0;212.6;228.2;243.8;259.4;275.0;290.6;306.2;321.8;337.4;353.0;368.6;384.2;399.8;415.4;399.8;384.2;368.6;353.0;337.4;321.8;306.2;290.6;275.0;259.4;243.8;228.2;212.6;197.0;181.4;165.8;150.2;134.6;119.0;-100;-100"/></rect>
 
-  <text x="70" y="372" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#94A3B8">Design with purpose. Code with passion.</text>
+    </g>
 
-  <!-- code card -->
+  <g transform="translate(28 -86)">
+<!-- code card (VS Code style) -->
   <g filter="url(#shadow)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
@@ -77,5 +57,6 @@
         <text x="688" y="314" fill="#94A3B8">};</text>
       </g>
     </g>
+  </g>
   </g>
 </svg>
