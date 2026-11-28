@@ -48,7 +48,7 @@ Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
 
 <div align="center">
 
-
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,java,mysql,postgres,figma,git,github,vscode" alt="HTML, CSS, JavaScript, PHP, Laravel, Java, MySQL, PostgreSQL, Figma, Git, GitHub, VS Code" />
 
 </div>
 
@@ -59,8 +59,7 @@ Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
 | **Backend** | PHP, Laravel, Java |
 | **Database** | MySQL, PostgreSQL |
 | **Tools & Deployment** | Git, GitHub, VS Code, Railway |
-<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,java,mysql,postgres,figma,git,github,vscode" alt="HTML, CSS, JavaScript, PHP, Laravel, Java, MySQL, PostgreSQL, Figma, Git, GitHub, VS Code" />
+
 <br />
 
 ## Featured Projects
@@ -77,12 +76,16 @@ Makes finding misplaced belongings on campus easier.
 
 - Upload and browse photos of found items
 - AI-assisted categorization and descriptions
-- Search via the homepage or a chatbot
+- Search via the homepage or Galih AI, the built-in chatbot
 - Secret-feature verification before the finder's contact is revealed
 
 `Laravel` `PostgreSQL` `REST API` `Figma` `AI`
 
 **Role:** UI/UX Design & Frontend Development
+
+<img src="assets/landf-hero.jpg" alt="LandF landing page: Barang hilang, ketemu lagi" width="100%" />
+<br /><br />
+<img src="assets/landf-ai.jpg" alt="LandF Galih AI assistant section" width="100%" />
 
 </td>
 <td width="50%" valign="top">
@@ -112,9 +115,9 @@ A digital experience for healthcare service management.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg?game=pacman" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Abel0903/Abel0903/pacman-output/pacman-contribution-graph.svg" width="100%">
 </picture>
 
 <br /><br />
