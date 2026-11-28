@@ -25,8 +25,8 @@ Informatics student focused on **Frontend Development** and **UI/UX Design**. I 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,java,mysql,postgres,figma,git,github,vscode" alt="HTML, CSS, JavaScript, PHP, Laravel, Java, MySQL, PostgreSQL, Figma, Git, GitHub, VS Code" />
-
 </div>
+<br>
 
 | Area | Stack |
 | :--- | :--- |
