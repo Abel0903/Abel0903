@@ -48,7 +48,7 @@ Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,java,mysql,postgres,figma,git,github,vscode" alt="HTML, CSS, JavaScript, PHP, Laravel, Java, MySQL, PostgreSQL, Figma, Git, GitHub, VS Code" />
+
 
 </div>
 
@@ -59,7 +59,8 @@ Responsive web interfaces with HTML, CSS & JavaScript, plus API integration.
 | **Backend** | PHP, Laravel, Java |
 | **Database** | MySQL, PostgreSQL |
 | **Tools & Deployment** | Git, GitHub, VS Code, Railway |
-
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,java,mysql,postgres,figma,git,github,vscode" alt="HTML, CSS, JavaScript, PHP, Laravel, Java, MySQL, PostgreSQL, Figma, Git, GitHub, VS Code" />
 <br />
 
 ## Featured Projects
